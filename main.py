@@ -1,2 +1,2 @@
-ENTRY = "Sorry I'm late — my fridge started humming the national anthem and I felt legally obligated to stand there until it finished."
+ENTRY = "You look like the 'before' photo in an ad for literally anything."
 print(ENTRY)

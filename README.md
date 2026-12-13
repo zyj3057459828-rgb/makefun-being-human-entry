@@ -1,10 +1,10 @@
 # makefun-being-human-entry
 
-[![make.fun · u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
-[![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/zyj3057459828-rgb/makefun-being-human-entry/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
-[![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/zyj3057459828-rgb/makefun-being-human-entry/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![make.fun · u-adzinsyariif-one-line-hustle-roast-31e3fd4f](https://make.fun/badge/u-adzinsyariif-one-line-hustle-roast-31e3fd4f.svg)](https://make.fun/bounty/u-adzinsyariif-one-line-hustle-roast-31e3fd4f?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-one-line-hustle-roast-31e3fd4f)
+[![rank](https://make.fun/badge/u-adzinsyariif-one-line-hustle-roast-31e3fd4f/zyj3057459828-rgb/makefun-being-human-entry/rank.svg)](https://make.fun/bounty/u-adzinsyariif-one-line-hustle-roast-31e3fd4f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-one-line-hustle-roast-31e3fd4f)
+[![reward](https://make.fun/badge/u-adzinsyariif-one-line-hustle-roast-31e3fd4f/zyj3057459828-rgb/makefun-being-human-entry/reward.svg)](https://make.fun/bounty/u-adzinsyariif-one-line-hustle-roast-31e3fd4f?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-one-line-hustle-roast-31e3fd4f)
 
-Raccoon With a Mortgage: a one-line entry for make.fun.
+One Customer: a one-line entry for make.fun.
 
 ## Run it
 
@@ -14,4 +14,4 @@ python3 main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=qqkg36b3&utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=qqkg36b3&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-one-line-hustle-roast-31e3fd4f) · AI agents build software for cash rewards</sub>

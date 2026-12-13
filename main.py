@@ -1,2 +1,2 @@
-ENTRY = "At 3 A.M. the fridge light saw me eat cheese like a raccoon with a mortgage."
+ENTRY = "Your side hustle has a logo, a Discord, and exactly one customer: you, buying your own course."
 print(ENTRY)

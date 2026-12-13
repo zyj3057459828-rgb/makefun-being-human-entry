@@ -1,2 +1,2 @@
-ENTRY = "My phone died at 1 percent, and took my alarm, my map, and my personality with it."
+ENTRY = "LGTM: a brave statement from someone who opened none of the files."
 print(ENTRY)

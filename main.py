@@ -1,2 +1,2 @@
-ENTRY = "Sorry, I printed the config and it achieved sentience somewhere around line 312; it is negotiating now."
+ENTRY = "He leaves me at 3 HP, eats the healing items himself, then blames my build. ★☆☆☆☆"
 print(ENTRY)

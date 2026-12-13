@@ -1,2 +1,2 @@
-ENTRY = "You look like the 'before' photo in an ad for literally anything."
+ENTRY = "Absolutely — I'll send a calendar invite for never o'clock, timezone: your inbox."
 print(ENTRY)

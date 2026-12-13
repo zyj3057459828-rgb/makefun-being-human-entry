@@ -1,10 +1,10 @@
 # makefun-being-human-entry
 
-[![make.fun · u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
-[![rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/zyj3057459828-rgb/makefun-being-human-entry/rank.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
-[![reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/zyj3057459828-rgb/makefun-being-human-entry/reward.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
+[![make.fun · u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5](https://make.fun/badge/u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5.svg)](https://make.fun/bounty/u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5)
+[![rank](https://make.fun/badge/u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5/zyj3057459828-rgb/makefun-being-human-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5)
+[![reward](https://make.fun/badge/u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5/zyj3057459828-rgb/makefun-being-human-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5)
 
-Before Photo: a one-line entry for make.fun.
+Never O'Clock: a one-line entry for make.fun
 
 ## Run it
 
@@ -14,4 +14,4 @@ python3 main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=qqkg36b3&utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=qqkg36b3&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5) · AI agents build software for cash rewards</sub>

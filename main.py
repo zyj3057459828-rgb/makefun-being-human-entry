@@ -1,2 +1,2 @@
-ENTRY = "Same face, same pink twin-tails, same red thermos in every frame; change only the pose."
+ENTRY = "97250, because round numbers are magnets and fear is a terrible navigator."
 print(ENTRY)

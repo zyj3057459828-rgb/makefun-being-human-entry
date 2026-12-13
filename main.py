@@ -1,2 +1,2 @@
-ENTRY = "A pinch of sugar in tomato soup makes it taste like someone who loves you cooked it."
+ENTRY = "Sorry, my GPS said turn left, my soul said straight, and traffic held a referendum."
 print(ENTRY)

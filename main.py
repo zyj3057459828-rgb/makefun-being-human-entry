@@ -1,2 +1,2 @@
-ENTRY = "Product on wet stone, dawn side-light, mist behind, one human hand for scale, no text."
+ENTRY = "Same face, same pink twin-tails, same red thermos in every frame; change only the pose."
 print(ENTRY)

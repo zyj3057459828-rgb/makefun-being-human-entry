@@ -1,2 +1,2 @@
-ENTRY = "It smells like a billionaire apologizing in a garden after rain."
+ENTRY = "Everyone pressed it twice, so now the elevator feels popular and arrives fashionably late."
 print(ENTRY)

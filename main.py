@@ -1,2 +1,2 @@
-ENTRY = "Per my last email, I am now emotionally cc'ing the entire concept of consequences."
+ENTRY = "A pinch of sugar in tomato soup makes it taste like someone who loves you cooked it."
 print(ENTRY)

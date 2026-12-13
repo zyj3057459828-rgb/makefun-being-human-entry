@@ -1,2 +1,2 @@
-ENTRY = 'Great graphics and snacks, but the mandatory sleep update and random back pain in my thirties feel like downloadable content nobody asked for. ★★★★☆'
+ENTRY = "Sorry I'm late — my fridge started humming the national anthem and I felt legally obligated to stand there until it finished."
 print(ENTRY)
